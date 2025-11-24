@@ -1,0 +1,12 @@
+c82613802a2790234dd382a01ae1b135 *DESCRIPTION
+59a21fc7307d28a3bf538f8c9530b667 *NAMESPACE
+c80a62b7023f425d56df642486a4dd93 *NEWS.md
+b8ad9910179fda6b4ada3f7c6add5ecf *R/loop_timechecker.R
+f8746218203c0c6f274174ad2d95289b *R/sec_to_chr.R
+1689d3271a29f4b2a045e42892dbee61 *R/step_timechecker.R
+b463d78a27695ecf21c407b512d6ce36 *README.md
+41ff984a4f48782c7e4e0a356e8dfd94 *man/set_loop_timechecker.Rd
+8f26eea1c21206a8714c50be8cb294d5 *man/set_step_timechecker.Rd
+5409f6bbd5293aa95f0e56ce2355bc98 *tests/testthat.R
+5de9743e92fdeb7983d84b4f1ea2b71f *tests/testthat/test-loop_timechecker.R
+aab9a54a1a045bb8cf3440fb8a797bd0 *tests/testthat/test-step_timechecker.R
